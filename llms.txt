@@ -1,0 +1,19 @@
+# java-tenant-payment-buckets
+
+> Spring-style Java workflow for tenant buckets, payment risk decisions, and audit notifications.
+
+## What this repository proves
+
+User outcome: A runnable payment workflow that creates a tenant bucket, records an audit notification, and exposes a deterministic risk decision.
+Use case: tenant-payment-audit
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `storage.bucket.create`
+
+Infrai capabilities used: storage.bucket.create, storage.object.put
+Runnable entry points: see README.md
+Verification sources: `src/test/java/com/example/fintech/PaymentWorkflowTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
